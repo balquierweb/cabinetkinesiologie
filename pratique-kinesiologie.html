@@ -10,6 +10,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+  .kin-nav { display: flex; flex-wrap: wrap; gap: .6rem 1.15rem; padding: 1rem 0; border-top: 1px solid currentColor; }
+  main > section { margin-block: 2rem; scroll-margin-top: 6rem; }
+  main > section > h2 { font-size: clamp(1.65rem, 3.8vw, 2.15rem); }
+  .kin-note { background: rgba(67, 87, 67, .08); border-radius: .75rem; padding: 1rem 1.25rem; margin-top: 1.5rem; }
+  .kin-note h3 { margin-top: 0; }
+  .kin-note p { margin-bottom: 0; }
+  .kin-steps li + li { margin-top: .6rem; }
+</style>
 </head>
 <body>
 <header class="header"><div class="wrap bar">
@@ -23,8 +32,59 @@
 <h1 style="font-size: clamp(2.4rem, 6vw, 4.5rem)">Kinésiologie</h1>
 <p>Un temps pour explorer ce qui vous préoccupe à l’aide du test musculaire.</p>
 </div>
-<section><h2 style="font-size: 1.9rem">Pourquoi choisir cette séance&nbsp;?</h2><p>Pour prendre un temps d’écoute et explorer ce qui vous préoccupe. L’échange initial reste bref et vous choisissez ce que vous souhaitez partager.</p></section>
-<section><h2 style="font-size: 1.9rem">Déroulement de la séance</h2><p>Nous commençons par un court échange sur le motif de votre venue. Vous n’avez pas besoin de raconter toute votre histoire. Votre corps s’exprime aussi à travers ses réactions. Vous restez habillé·e sur la table et j’exerce une légère pression, généralement au poignet, pour observer ces réactions. Comptez 1 h 30 pour un premier rendez-vous.</p></section>
+<nav class="kin-nav" aria-label="Sur cette page">
+  <a href="#comprendre">Comprendre</a><a href="#pour-qui">À qui s’adresse la séance</a><a href="#test">Test musculaire</a><a href="#seance">Déroulement</a><a href="#approche">Mon approche</a>
+</nav>
+
+<section id="comprendre">
+  <h2>Qu’est-ce que la kinésiologie&nbsp;?</h2>
+  <p>La kinésiologie de bien-être s’inspire notamment de la chiropractie, des travaux du Dr George Goodheart dans les années 1960 et de notions issues de la médecine traditionnelle chinoise. Elle propose un temps d’écoute autour de ce que vous ressentez sur les plans physique, émotionnel et mental.</p>
+  <p>Notre corps s’exprime aussi à travers ses réactions. Un événement marquant ou une période de stress peut, par exemple, s’accompagner de tensions. Dans mon approche, j’explore avec vous ces ressentis, ainsi que les notions d’équilibre et d’énergie propres à la pratique.</p>
+</section>
+
+<section id="pour-qui">
+  <h2>La kinésiologie, pour quoi et pour qui&nbsp;?</h2>
+  <p>Vous pouvez venir pour prendre du recul sur ce qui vous préoccupe ou simplement pour faire une pause. Voici quelques sujets que vous pouvez choisir d’aborder en séance.</p>
+  <ul>
+    <li>Stress au travail ou à la maison, période de surcharge ou de changement.</li>
+    <li>Confiance en soi, appréhension d’une échéance sportive ou difficulté à faire un choix.</li>
+    <li>Difficultés à se concentrer ou à s’organiser, procrastination.</li>
+    <li>Deuil, émotions difficiles ou préoccupations liées au sommeil.</li>
+  </ul>
+  <p>Pour une séance concernant un enfant ou un adolescent, contactez-moi pour échanger sur son âge et ses besoins.</p>
+  <aside class="kin-note" aria-labelledby="cadre-seance">
+    <h3 id="cadre-seance">Le cadre de la séance</h3>
+    <p>La kinésiologie est une démarche de bien-être complémentaire au suivi médical. En cas de douleur, de blessure ou de symptôme persistant, demandez d’abord un avis médical. Pour un bébé ou un enfant qui présente des symptômes, adressez-vous à son professionnel de santé.</p>
+  </aside>
+</section>
+
+<section id="test">
+  <h2>Le test musculaire</h2>
+  <p>J’exerce une légère pression, généralement au poignet, pour observer comment le bras réagit. Le test porte sur le tonus musculaire. Dans ma pratique, cette observation me sert de repère pour choisir les gestes ou les exercices proposés pendant la séance.</p>
+  <p>La fiabilité du test pour poser un diagnostic n’est pas établie. La « mémoire du corps » fait partie du vocabulaire de la pratique. Les réactions musculaires ne permettent pas de vérifier des souvenirs ni de déterminer la cause d’un symptôme. <a href="https://www.inserm.fr/wp-content/uploads/2017-12/inserm-rapportthematique-evaluationkinesiologies-2017-0.pdf">Lire l’évaluation de l’Inserm</a></p>
+</section>
+
+<section>
+  <h2>Que peut-on ressentir après une séance&nbsp;?</h2>
+  <p>Le ressenti varie d’une personne à l’autre. Vous pouvez vous sentir détendu·e, fatigué·e ou simplement avoir besoin d’un moment pour faire le point. En fin de séance, nous échangeons sur ce que vous avez ressenti et sur ce que vous souhaitez faire ensuite.</p>
+</section>
+
+<section id="seance">
+  <h2>Comment se passe la séance&nbsp;?</h2>
+  <ol class="kin-steps">
+    <li><strong>Un court échange.</strong> Vous présentez le motif de votre venue avec vos mots, en partageant seulement ce que vous souhaitez.</li>
+    <li><strong>L’installation.</strong> Vous restez habillé·e et vous vous allongez sur la table. Un plaid et des coussins sont disponibles pour votre confort.</li>
+    <li><strong>Le test musculaire.</strong> Je vous propose une légère pression au poignet et, selon la séance, des mouvements ou des exercices simples.</li>
+    <li><strong>Le retour sur la séance.</strong> Vous vous relevez à votre rythme. Je vous propose un verre d’eau et nous prenons le temps d’échanger.</li>
+  </ol>
+  <p>Prévoyez 1 h 30 pour le premier rendez-vous. Les séances suivantes peuvent durer jusqu’à une heure. Si vous souhaitez un suivi, les rendez-vous sont généralement espacés de trois à quatre semaines.</p>
+</section>
+
+<section id="approche">
+  <h2>Mon approche</h2>
+  <p>Je vous écoute avec douceur et sans jugement, en respectant votre rythme. Vous n’avez pas besoin de raconter toute votre histoire. Je peux vous poser quelques questions et adapter la séance à ce que vous souhaitez aborder.</p>
+  <p>J’utilise notamment les modes digitaux de la Pratique Kinésiologie Professionnelle et les techniques de Santé par le Toucher (<em>Touch for Health</em>). Selon la séance, je peux aussi proposer des exercices inspirés de l’Édu-K (<em>Brain Gym</em>).</p>
+</section>
 <section><h2 style="font-size: 1.9rem">Durée et tarifs</h2><p>Première séance au cabinet, 1 h 30 · 80 €. Étudiants et demandeurs d’emploi · 40 € par séance.</p></section>
 <div class="actions"><a class="button primary" href="https://calendar.google.com/calendar/appointments/AcZssZ2mCmr7zhWkhwrENjdnD4guYC9gUIM2Hni1SeQ=?gv=true">Prendre rendez-vous</a><a class="text-link" href="./#contact">Poser une question</a></div>
 </main>
