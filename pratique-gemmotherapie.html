@@ -10,6 +10,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+  .gem-nav { display:flex; flex-wrap:wrap; gap:.55rem; padding:1rem 0 1.5rem; }
+  .gem-nav a { padding:.35rem .7rem; background:#e7ece3; border-radius:6px; text-decoration:none; }
+  .gem-nav a:hover { text-decoration:underline; }
+  main > section { padding-block:clamp(1.5rem,4vw,2.5rem); border-top:1px solid #d5ddd2; scroll-margin-top:6rem; }
+  main > section > h2 { margin:0 0 1rem; font-size:clamp(1.65rem,3.8vw,2.2rem); line-height:1.15; }
+  main > section > p { max-width:70ch; margin:0 0 .85rem; }
+  main > section > p:last-child { margin-bottom:0; }
+  .gem-steps { padding-left:1.4rem; }
+  .gem-steps li + li { margin-top:.65rem; }
+  main > .gem-note { background:#e7ece3; border:0; border-left:4px solid #2e4838; border-radius:0 6px 6px 0; padding:1.25rem; margin-bottom:1.5rem; }
+</style>
 </head>
 <body>
 <header class="header"><div class="wrap bar">
@@ -23,9 +35,33 @@
 <h1 style="font-size: clamp(2.4rem, 6vw, 4.5rem)">Gemmothérapie</h1>
 <p>Un rendez-vous pour découvrir les macérats de bourgeons et de jeunes pousses.</p>
 </div>
-<section><h2 style="font-size: 1.9rem">Pourquoi choisir cette séance&nbsp;?</h2><p>Pour découvrir cette pratique et poser vos questions sur les préparations à base de bourgeons et de jeunes pousses.</p></section>
-<section><h2 style="font-size: 1.9rem">Déroulement de la séance</h2><p>La séance commence par un échange sur vos attentes et vos habitudes. Je vous présente les préparations utilisées dans cette pratique et réponds à vos questions. Comptez environ une heure.</p></section>
-<section><h2 style="font-size: 1.9rem">Durée et tarifs</h2><p>1 h · 80 €.</p></section>
+<nav class="gem-nav" aria-label="Sur cette page">
+  <a href="#origines">Origines</a><a href="#bourgeons">Les bourgeons</a><a href="#preparation">Préparation</a><a href="#precautions">Précautions</a><a href="#seance">Déroulement</a><a href="#tarifs-gem">Durée et tarifs</a>
+</nav>
+<section id="origines">
+  <h2>Qu’est-ce que la gemmothérapie&nbsp;?</h2>
+  <p>La gemmothérapie, du latin <em>gemmae</em> (« bourgeons »), est une branche de la phytothérapie qui utilise les bourgeons et les jeunes pousses d’arbres et d’arbustes. Elle se distingue par le choix de parties végétales en pleine croissance.</p>
+  <p>À la fin des années 1960, le Dr Pol Henry, médecin phytothérapeute belge, s’intéresse aux bourgeons et aux tissus végétaux à partir desquels se développent les feuilles, les tiges et les fleurs. En France, le Dr Max Tétau poursuit le développement de cette pratique et lui donne le nom de gemmothérapie.</p>
+</section>
+<section id="bourgeons">
+  <h2>Pourquoi utiliser les bourgeons&nbsp;?</h2>
+  <p>Les bourgeons renferment des tissus à partir desquels la plante se développe. Selon l’espèce, ils peuvent contenir des acides aminés, des polyphénols, des enzymes, des phytohormones comme les gibbérellines ou les cytokinines, et des dérivés terpéniques, par exemple dans le bourgeon de cassis.</p>
+  <p>La gemmothérapie s’intéresse à cette phase de croissance du végétal. En séance, nous prenons le temps de découvrir les préparations et d’échanger sur vos attentes.</p>
+</section>
+<section id="preparation">
+  <h2>De la cueillette au macérat</h2>
+  <ol class="gem-steps">
+    <li><strong>Cueillette.</strong> À la sortie de l’hiver, les bourgeons et les jeunes pousses sont récoltés, de préférence à la main.</li>
+    <li><strong>Macération.</strong> Dans la méthode présentée ici, la macération dure 21 jours dans un mélange de miel, d’eau et d’alcool. Ce mélange sert à extraire différents composés des bourgeons et à conserver la préparation.</li>
+    <li><strong>Filtration.</strong> Le macérat est filtré, puis mis en flacons de verre foncé.</li>
+  </ol>
+</section>
+<section id="precautions" class="gem-note">
+  <h2>Précautions d’utilisation</h2>
+  <p>Certains macérats peuvent être contre-indiqués ou interagir avec des médicaments. Si vous suivez un traitement, demandez conseil à votre médecin ou à votre pharmacien avant d’en prendre. La composition et les précautions varient selon le produit et la plante utilisée.</p>
+</section>
+<section id="seance"><h2>Déroulement de la séance</h2><p>La séance commence par un échange sur vos attentes et vos habitudes. Je vous présente les préparations utilisées dans cette pratique et réponds à vos questions. Comptez environ une heure.</p></section>
+<section id="tarifs-gem"><h2>Durée et tarifs</h2><p>1 h · 80 €.</p></section>
 <div class="actions"><a class="button primary" href="https://calendar.google.com/calendar/appointments/AcZssZ2mCmr7zhWkhwrENjdnD4guYC9gUIM2Hni1SeQ=?gv=true">Prendre rendez-vous</a><a class="text-link" href="./#contact">Poser une question</a></div>
 </main>
 <footer><div class="wrap footer-bottom">© Bérengère Alquier-Dupin</div></footer>
