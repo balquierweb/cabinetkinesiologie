@@ -10,6 +10,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+  .amma-nav { display:flex; flex-wrap:wrap; gap:.55rem; padding:1rem 0 1.5rem; }
+  .amma-nav a { padding:.35rem .7rem; background:#e7ece3; border-radius:6px; text-decoration:none; }
+  .amma-nav a:hover { text-decoration:underline; }
+  main > section { padding-block:clamp(1.5rem,4vw,2.5rem); border-top:1px solid #d5ddd2; scroll-margin-top:6rem; }
+  main > section > h2 { margin:0 0 1rem; font-size:clamp(1.65rem,3.8vw,2.2rem); line-height:1.15; }
+  main > section > p { max-width:70ch; margin:0 0 .85rem; }
+  main > section > p:last-child { margin-bottom:0; }
+  main > section > ul { padding-left:1.3rem; margin:.5rem 0 1rem; }
+  main > section > p + h2 { margin-top:1.5rem; }
+</style>
 </head>
 <body>
 <header class="header"><div class="wrap bar">
@@ -23,9 +34,44 @@
 <h1 style="font-size: clamp(2.4rem, 6vw, 4.5rem)">Amma crânien Kubo</h1>
 <p>Un massage centré sur la tête, de la racine à la pointe des cheveux, de la nuque et des épaules. Il invite à une relaxation profonde de l’esprit et à retrouver de l’énergie dans les heures qui suivent.</p>
 </div>
-<section><h2 style="font-size: 1.9rem">Pourquoi choisir cette séance&nbsp;?</h2><p>Pour faire une pause et profiter d’un massage ciblé sur la tête, la nuque et les épaules. Vous pouvez me signaler les zones sensibles et la pression qui vous convient.</p></section>
-<section><h2 style="font-size: 1.9rem">Déroulement de la séance</h2><p>Le massage alterne pressions et gestes doux, adaptés à votre confort. Une séance individuelle dure 45 minutes. Une version courte est proposée en entreprise sur devis.</p></section>
-<section><h2 style="font-size: 1.9rem">Durée et tarifs</h2><p>45 min au cabinet · 45 €. 45 min à domicile · 55 €. En entreprise sur devis.</p></section>
+<nav class="amma-nav" aria-label="Sur cette page">
+  <a href="#massage">Le massage</a><a href="#bienfaits">Biens faits</a><a href="#lieux">Lieux</a><a href="#seance">Déroulement</a><a href="#tarifs-amma">Durée et tarifs</a>
+</nav>
+<section id="massage">
+  <p>Le <strong>AMMA CRÂNiEN KUBO</strong> au delà de vous <strong>détendre</strong> pendant la séance de 15 min ou de 40 minutes, va vous <strong>redonner du peps</strong> pour les heures qui suivent.</p>
+  <h2>Qu'est-ce que le Amma Crânien "Kubo"?</h2>
+  <p>Amma signifie "Massage avec les mains".</p>
+  <p>Puisant ses racines au Japon depuis 1300 ans, le Amma crânien repose sur l'art traditionnel d'acupressions. Il s’effectue sur le haut du dos, le visage, le crâne et les cheveux.</p>
+  <p>Le praticien stimule</p>
+  <ul>
+    <li>des points acupuncture situés sur les méridiens de la tête,</li>
+    <li>les cheveux en les lissant entre ses ongles,</li>
+  </ul>
+  <p>ce qui est particulièrement recommandé pour activer la circulation et harmoniser la distribution de l’énergie dans le corps.</p>
+  <p><strong>Amma Crânien Kubo c'est donc un massage d'acupressions du crâne, des cheveux et du visage</strong>,</p>
+</section>
+<section id="bienfaits">
+  <h2>Quels sont ses biens faits ?</h2>
+  <p>Se faire relaxer avec cette technique, redonne <strong>tonus</strong>, <strong>vitalité</strong> et procure une agréable voire <strong>profonde détente</strong>.</p>
+  <p><strong>Relaxant et reboostant en peu de temps.</strong></p>
+</section>
+<section id="lieux">
+  <h2>Dans quels lieux puis-je profiter du Amma Crânien Kubo?</h2>
+  <p>Il peut à la fois se pratiquer</p>
+  <ul><li><strong>au sein de votre entreprise</strong></li></ul>
+  <p>mais également lors d'évènements ponctuels tels que</p>
+  <ul>
+    <li><strong>salons professionnels</strong></li>
+    <li><strong>congrès</strong></li>
+    <li><strong>formations</strong></li>
+    <li><strong>inaugurations</strong>, etc...</li>
+  </ul>
+  <p>ou tout simplement</p>
+  <ul><li><strong>chez vous</strong>, ou</li><li><strong>à mon cabinet</strong>.</li></ul>
+  <p><strong>Facilement adaptable,</strong> il peut se pratiquer <strong>partout à l’intérieur</strong> comme <strong>à l’extérieur</strong> (si la météo le permet ! )</p>
+</section>
+<section id="seance"><h2>Déroulement de la séance</h2><p>Le massage alterne pressions et gestes doux, adaptés à votre confort. Une séance individuelle dure 45 minutes. Une version courte est proposée en entreprise sur devis.</p></section>
+<section id="tarifs-amma"><h2>Durée et tarifs</h2><p>45 min au cabinet · 45 €. 45 min à domicile · 55 €. En entreprise sur devis.</p></section>
 <div class="actions"><a class="button primary" href="https://calendar.google.com/calendar/appointments/AcZssZ2mCmr7zhWkhwrENjdnD4guYC9gUIM2Hni1SeQ=?gv=true">Prendre rendez-vous</a><a class="text-link" href="./#contact">Poser une question</a></div>
 </main>
 <footer><div class="wrap footer-bottom">© Bérengère Alquier-Dupin</div></footer>
