@@ -10,6 +10,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+.parcours-page { background: #e8f0e5; }
+.parcours-page .parcours-back { margin-bottom: 1.5rem; }
+.parcours-page .parcours-intro { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); align-items: center; gap: clamp(1.25rem, 5vw, 4rem); }
+.parcours-page .parcours-intro img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 35%; border-radius: 12px; }
+.parcours-page h1 { margin: 0 0 .4em; }
+.parcours-page .parcours-intro p { max-width: 42rem; }
+.parcours-page .parcours-etapes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: clamp(1.5rem, 4vw, 3rem); }
+.parcours-page .parcours-etapes > section { background: #fffefa; border: 1px solid #aebfad; border-radius: 12px; padding: clamp(1.1rem, 3vw, 2rem); }
+.parcours-page .parcours-etapes h2 { font-size: clamp(1.4rem, 2.4vw, 2rem); margin: 0 0 .7rem; }
+.parcours-page .parcours-etapes p:last-child { margin-bottom: 0; }
+@media (max-width: 720px) {
+  .parcours-page .parcours-intro, .parcours-page .parcours-etapes { grid-template-columns: minmax(0, 1fr); }
+  .parcours-page .parcours-intro img { max-width: 24rem; }
+}
+</style>
 </head>
 <body id="accueil">
 <a class="skip" href="#contenu">Aller au contenu</a>
@@ -20,14 +36,14 @@
     <a class="button primary" href="index.html#rendez-vous">Prendre rendez-vous</a>
   </div>
 </header>
-<main id="contenu">
+<main id="contenu" class="parcours-page">
   <div class="wrap section">
-    <a class="button primary" href="index.html#parcours">Retour à l’accueil</a>
-    <div class="about" style="margin-top: 1.5rem;">
+    <a class="button primary parcours-back" href="index.html#parcours">Retour à l’accueil</a>
+    <div class="parcours-intro">
       <div class="about-picture"><img src="media/portrait.jpg" alt="Bérengère Alquier-Dupin"></div>
       <div><h1>Mon parcours</h1><p>Je suis Bérengère Alquier-Dupin. Avant de devenir kinésiologue, j’ai travaillé dans le cinéma et l’audiovisuel. Ma rencontre avec le Reiki, puis ma formation en kinésiologie, m’ont amenée à changer de métier.</p></div>
     </div>
-    <div style="max-width: 46rem; margin: 2rem auto 0;">
+    <div class="parcours-etapes">
       <section>
         <h2>De l’audiovisuel à la Côte basque</h2>
         <p>J’ai grandi en Afrique, notamment à Madagascar. Diplômée en cinéma comme cadreuse, j’ai travaillé une dizaine d’années dans l’audiovisuel à Madagascar, dans le cadrage et la réalisation. J’ai aussi vécu aux États-Unis et à Londres avant de m’installer sur la Côte basque en 2009 avec mes trois enfants.</p>
